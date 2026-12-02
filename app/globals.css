@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+/* ===== Token (StyleGuide §2–§5) ===== */
+:root {
+  --bg-void: #070608;
+  --bg-obsidian: #0d0b0f;
+  --surface-1: #141116;
+  --surface-2: #1c181f;
+  --surface-glass: rgb(20 17 22 / 0.55);
+  --border-subtle: rgb(255 237 220 / 0.08);
+  --border-strong: rgb(255 237 220 / 0.16);
+
+  --text-primary: #f5ede6;
+  --text-secondary: #b8aca3;
+  --text-muted: #7c716a;
+
+  --neon-ember: #ff8a3d;
+  --neon-solar: #ffc46b;
+  --neon-crimson: #ff4d5e;
+  --neon-cyan: #4fd8e0;
+
+  --glow-ember: 0 0 24px rgb(255 138 61 / 0.35), 0 0 2px rgb(255 138 61 / 0.9);
+  --grad-ember: linear-gradient(135deg, #ffc46b 0%, #ff8a3d 45%, #ff4d5e 100%);
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+@theme inline {
+  --color-void: var(--bg-void);
+  --color-obsidian: var(--bg-obsidian);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+  --color-fg: var(--text-primary);
+  --color-fg-2: var(--text-secondary);
+  --color-fg-3: var(--text-muted);
+  --color-ember: var(--neon-ember);
+  --color-solar: var(--neon-solar);
+  --color-crimson: var(--neon-crimson);
+  --color-cyan: var(--neon-cyan);
+
+  --font-display: var(--font-syne), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+
+  --radius-card: 22px;
+  --ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ===== Dasar ===== */
+html {
+  background: var(--bg-void);
+  color: var(--text-primary);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+body { font-family: var(--font-sans); background: var(--bg-void); }
+::selection { background: rgb(255 138 61 / 0.35); color: var(--text-primary); }
+
+:focus-visible {
+  outline: 2px solid var(--neon-ember);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ===== Utilitas ===== */
+@utility container-x {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+@utility mono-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+@utility text-gradient-ember {
+  background: var(--grad-ember);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+@utility glass {
+  background: var(--surface-glass);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--border-subtle);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+/* ShinyText */
+.shiny-text {
+  background: linear-gradient(110deg, var(--text-secondary) 35%, #fff4e6 50%, var(--text-secondary) 65%);
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 4.5s linear infinite;
+}
+@keyframes shine { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Welcome screen sudah dilihat di sesi ini → sembunyikan sebelum paint (lihat skrip di (site)/layout). */
+html[data-intro="seen"] [aria-label="Pembuka situs"] { display: none; }
+
+/* Maskot berkedip */
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(0.1); } }
+.mascot-eye { animation: blink 4.2s infinite; transform-origin: center; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

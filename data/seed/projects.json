@@ -1,0 +1,5 @@
+[
+  { "id": "prj-1", "slug": "contoh-web", "title": "Contoh Project Web", "category": "web", "summary": "Ringkasan singkat project. Ganti lewat Dashboard → Projects.", "description": "", "gallery": [], "stack": ["Next.js", "TypeScript"], "featured": true, "order": 1, "status": "draft" },
+  { "id": "prj-2", "slug": "contoh-it", "title": "Contoh Project IT/System", "category": "it-system", "summary": "Misal: standarisasi instalasi & maintenance PC.", "description": "", "gallery": [], "stack": ["Windows Server", "Imaging"], "featured": false, "order": 2, "status": "draft" },
+  { "id": "prj-3", "slug": "contoh-network", "title": "Contoh Project Networking", "category": "networking", "summary": "Misal: desain ulang jaringan kantor dengan VLAN.", "description": "", "gallery": [], "stack": ["MikroTik", "VLAN", "Hotspot"], "featured": false, "order": 3, "status": "draft" }
+]

@@ -1,0 +1,5 @@
+[
+  { "id": "exp-fe", "role": "frontend", "title": "Frontend Developer", "organization": "Contoh: Nama Perusahaan / Freelance", "location": "Indonesia", "type": "Contoh", "startDate": "2024", "endDate": null, "highlights": ["Contoh pencapaian — ubah lewat dashboard"], "tools": ["React", "Next.js", "Tailwind CSS"], "order": 1, "status": "draft" },
+  { "id": "exp-it", "role": "it-support", "title": "IT Support", "organization": "Contoh: Nama Instansi", "location": "Indonesia", "type": "Contoh", "startDate": "2023", "endDate": "2024", "highlights": ["Contoh pencapaian — ubah lewat dashboard"], "tools": ["Windows", "Hardware", "Helpdesk"], "order": 2, "status": "draft" },
+  { "id": "exp-net", "role": "network", "title": "Network Administrator", "organization": "Contoh: Nama Instansi", "location": "Indonesia", "type": "Contoh", "startDate": "2022", "endDate": "2023", "highlights": ["Contoh pencapaian — ubah lewat dashboard"], "tools": ["MikroTik", "Cisco", "VLAN"], "order": 3, "status": "draft" }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": "sk-1", "name": "HTML & CSS", "category": "frontend", "level": 4, "showInMarquee": true, "order": 1, "status": "published" },
+  { "id": "sk-2", "name": "JavaScript", "category": "frontend", "level": 4, "showInMarquee": true, "order": 2, "status": "published" },
+  { "id": "sk-3", "name": "React", "category": "frontend", "level": 3, "showInMarquee": true, "order": 3, "status": "published" },
+  { "id": "sk-4", "name": "Next.js", "category": "frontend", "level": 3, "showInMarquee": true, "order": 4, "status": "published" },
+  { "id": "sk-5", "name": "Tailwind CSS", "category": "frontend", "level": 4, "showInMarquee": true, "order": 5, "status": "published" },
+  { "id": "sk-6", "name": "Troubleshooting Hardware", "category": "it-support", "level": 4, "showInMarquee": true, "order": 6, "status": "published" },
+  { "id": "sk-7", "name": "Instalasi OS & Software", "category": "it-support", "level": 4, "showInMarquee": true, "order": 7, "status": "published" },
+  { "id": "sk-8", "name": "Helpdesk", "category": "it-support", "level": 4, "showInMarquee": false, "order": 8, "status": "published" },
+  { "id": "sk-9", "name": "MikroTik", "category": "networking", "level": 3, "showInMarquee": true, "order": 9, "status": "published" },
+  { "id": "sk-10", "name": "Cisco", "category": "networking", "level": 3, "showInMarquee": true, "order": 10, "status": "published" },
+  { "id": "sk-11", "name": "TCP/IP & Subnetting", "category": "networking", "level": 4, "showInMarquee": true, "order": 11, "status": "published" },
+  { "id": "sk-12", "name": "VLAN", "category": "networking", "level": 3, "showInMarquee": false, "order": 12, "status": "published" },
+  { "id": "sk-13", "name": "Git", "category": "tools", "level": 3, "showInMarquee": true, "order": 13, "status": "published" },
+  { "id": "sk-14", "name": "VS Code", "category": "tools", "level": 4, "showInMarquee": true, "order": 14, "status": "published" },
+  { "id": "sk-15", "name": "Figma", "category": "tools", "level": 3, "showInMarquee": true, "order": 15, "status": "published" }
+]

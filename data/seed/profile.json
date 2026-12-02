@@ -1,0 +1,20 @@
+[{
+  "id": "profile",
+  "fullName": "Muhammad Nur Abdul Hafidz",
+  "nickname": "Hafidz",
+  "headline": "Frontend Developer · IT Support · Network Administrator",
+  "roles": ["Frontend Developer", "IT Support", "Network Administrator"],
+  "bio": "Saya membangun antarmuka web yang cepat dan rapi, menyelesaikan masalah perangkat keras maupun perangkat lunak di lapangan, dan menjaga jaringan tetap stabil. Tiga peran ini membuat saya terbiasa melihat sebuah sistem secara utuh, dari piksel di layar sampai paket di kabel.",
+  "location": "Indonesia",
+  "avatarUrl": "/images/profile/profile",
+  "avatarAltUrl": "/images/profile/profile-asta",
+  "availability": "open",
+  "socials": {
+    "instagram": "https://www.instagram.com/mnahafidzz_/",
+    "tiktok": "https://www.tiktok.com/@fidz.3",
+    "whatsapp": "6287735607522",
+    "linkedin": "https://www.linkedin.com/in/muhammad-nur-abdul-hafidz-167064452",
+    "email": "abdulhafidz0987@gmail.com",
+    "github": "https://github.com/abdul-hafidz"
+  }
+}]

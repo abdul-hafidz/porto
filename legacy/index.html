@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portofolio pribadi - Web Developer & Designer" />
+    <meta name="author" content="Nama Kamu" />
+    <title>Portofolio | Muhammad Nur Abdul Hafidz</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="#hero">I'm Hafidz<span class="accent">.</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#skills">Keahlian</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO SECTION ===== -->
+        <section id="hero" class="section hero">
+            <div class="container hero-content">
+                <p class="hero-greeting">Halo, saya</p>
+                <h1 class="hero-name">Muhammad Nur Abdul Hafidz</h1>
+                <h2 class="hero-role">Web Developer &amp; UI Designer</h2>
+                <p class="hero-desc">
+                    Saya membangun pengalaman digital yang indah, cepat, dan mudah digunakan.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Lihat Proyek</a>
+                    <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="about-wrapper">
+                    <div class="about-image">
+                        <img src="assets/images/profile.jpg" alt="Foto profil Nama Kamu" />
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            Perkenalkan, saya adalah seorang web developer dengan pengalaman dalam
+                            membangun aplikasi web modern. Saya passionate terhadap UI/UX dan
+                            performa web.
+                        </p>
+                        <p>
+                            Di luar coding, saya suka membaca, mendesain, dan eksplorasi teknologi baru.
+                        </p>
+                        <a href="assets/cv.pdf" class="btn btn-primary" download>Unduh CV</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS SECTION ===== -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title">Keahlian</h2>
+                <div class="skills-grid">
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML &amp; CSS</h3>
+                        <p>Semantic HTML5, CSS3, Flexbox, Grid, Responsive Design</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>ES6+, DOM Manipulation, Fetch API, Async/Await</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">⚛️</div>
+                        <h3>React</h3>
+                        <p>Hooks, Component-based architecture, State management</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🗄️</div>
+                        <h3>Backend</h3>
+                        <p>Node.js, Express, REST API, MySQL, MongoDB</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>UI/UX Design</h3>
+                        <p>Figma, Wireframing, Prototyping, Design System</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🛠️</div>
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, VS Code, npm, Vite, Webpack</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS SECTION ===== -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section-title">Proyek</h2>
+                <div class="projects-grid">
+
+                    <!-- Project Card 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project1.jpg" alt="Screenshot proyek 1" />
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-sm" target="_blank" rel="noopener">Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Nama Proyek 1</h3>
+                            <p class="project-desc">Deskripsi singkat tentang proyek ini dan teknologi yang digunakan.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project2.jpg" alt="Screenshot proyek 2" />
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-sm" target="_blank" rel="noopener">Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Nama Proyek 2</h3>
+                            <p class="project-desc">Deskripsi singkat tentang proyek ini dan teknologi yang digunakan.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="assets/images/project3.jpg" alt="Screenshot proyek 3" />
+                            <div class="project-overlay">
+                                <a href="#" class="btn btn-sm" target="_blank" rel="noopener">Live Demo</a>
+                                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener">GitHub</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Nama Proyek 3</h3>
+                            <p class="project-desc">Deskripsi singkat tentang proyek ini dan teknologi yang digunakan.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">API</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title">Kontak</h2>
+                <p class="contact-subtitle">Punya proyek atau pertanyaan? Mari ngobrol!</p>
+
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" name="name" placeholder="Nama kamu" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="email@kamu.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tuliskan pesanmu..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+
+                <div class="contact-links">
+                    <a href="mailto:email@kamu.com" aria-label="Email">📧 email@kamu.com</a>
+                    <a href="https://github.com/username" target="_blank" rel="noopener" aria-label="GitHub">🐙
+                        GitHub</a>
+                    <a href="https://linkedin.com/in/username" target="_blank" rel="noopener" aria-label="LinkedIn">💼
+                        LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Nama Kamu. Dibuat dengan ❤️</p>
+            <a href="#hero" class="back-to-top" aria-label="Kembali ke atas">↑ Atas</a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Auto update tahun
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>

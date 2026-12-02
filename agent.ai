@@ -1,0 +1,89 @@
+# agent.ai — Aturan Operasional AI Agent
+# Proyek: Portofolio Dark Neon "Hafidz" — Multi-Layer Sinking Parallax + Admin Dashboard
+# Versi: 1.0 · Dibuat: 2026-11-26
+
+## 0. Hierarki Sumber Kebenaran
+1. `PRD.md`        → APA yang dibangun (fitur, arsitektur, data model, API).
+2. `StyleGuide.md` → BAGAIMANA tampilannya (token warna, tipografi, motion, layer map).
+3. `Task.md`       → URUTAN pengerjaan + status checklist.
+4. `agent.ai`      → ATURAN main (file ini).
+Jika terjadi konflik: PRD > StyleGuide > Task. Jika dokumen diam soal sesuatu,
+pilih opsi paling sederhana yang konsisten, lalu catat keputusannya di bagian
+"Decision Log" pada `Task.md`.
+
+## 1. Aturan Wajib Alur Kerja
+- R1  Baca `PRD.md`, `StyleGuide.md`, dan `Task.md` di awal setiap sesi sebelum menulis kode.
+- R2  Kerjakan sub-task SESUAI URUTAN fase di `Task.md`. Jangan melompat fase
+      kecuali dependensinya sudah tercentang.
+- R3  Setiap kali satu sub-task selesai DAN terverifikasi (build lolos, tampilan dicek),
+      ubah `- [ ]` menjadi `- [x]` di `Task.md` pada commit/langkah yang sama.
+      Jangan mencentang pekerjaan yang belum diverifikasi.
+- R4  Sub-task yang gagal/terblokir ditandai `- [!]` + satu baris alasan.
+- R5  Dilarang menambah fitur, library, atau section di luar PRD tanpa persetujuan
+      pemilik. Usulan ditulis di "Backlog / Usulan" pada `Task.md`.
+- R6  Jangan pernah menghapus atau menimpa file aset asli di `assets/images/`.
+      Semua hasil olahan ditulis ke `public/images/` lewat script yang bisa diulang.
+- R7  Berhenti dan minta review pemilik pada setiap "⛔ GATE" yang tertulis di `Task.md`.
+
+## 2. Standar Kode
+- TypeScript `strict: true`. Dilarang `any` kecuali dengan komentar alasan.
+- Next.js App Router. Default Server Component; tambah `"use client"` hanya pada
+  komponen yang butuh state, efek, atau animasi scroll.
+- Tailwind CSS memakai token dari `StyleGuide.md` (CSS variables + `@theme`).
+  Dilarang menulis warna hex mentah di komponen; selalu pakai token.
+- Struktur folder mengikuti PRD §7. Satu komponen per file, nama PascalCase.
+- Validasi semua input (form publik & dashboard) dengan Zod, di server.
+- Rahasia (password admin, secret JWT, key Supabase) hanya lewat `.env.local`;
+  tidak boleh di-commit dan tidak boleh di-import oleh client component.
+
+## 3. Aturan Data (Tanpa Hardcode Dummy)
+- D1  Semua konten publik (profil, sosial, experience, project, skill) dibaca dari
+      layer data (`lib/data/*` → repository). Komponen UI menerima data lewat props.
+- D2  Dilarang menulis teks konten, link sosial, atau daftar project langsung di JSX
+      setelah repository tersedia (Fase 4). Sebelum Fase 4, data awal hanya boleh
+      ada di `data/seed/*.json`, bukan tersebar di komponen.
+- D3  Data seed memakai data asli pemilik dari PRD §2. Placeholder project wajib
+      diberi `status: "draft"` agar tidak tampil di halaman publik.
+- D4  Setiap perubahan dari dashboard harus memicu `revalidatePath("/")` sehingga
+      halaman publik ter-update tanpa rebuild.
+
+## 4. Standar Performa & Animasi
+- P1  Animasi HANYA memakai `transform` dan `opacity` (plus `filter` ringan bila
+      perlu). Dilarang menganimasikan `top/left/width/height/margin/box-shadow`
+      per frame.
+- P2  Pasang `will-change: transform` hanya pada layer parallax yang aktif bergerak.
+      Lepaskan (`auto`) saat hero sudah keluar viewport.
+- P3  Target 60fps di desktop mid-range dan mobile mid-range (uji throttle CPU 4x).
+      Tidak boleh ada long task > 50ms saat scroll.
+- P4  Parallax dikendalikan satu sumber scroll (Lenis → Framer Motion `useScroll`).
+      Dilarang memasang listener `scroll` manual per layer.
+- P5  Jangan menumpuk `useSpring` di atas Lenis untuk layer parallax (double
+      smoothing = lag). Spring hanya untuk interaksi pointer (Magnet, Tilt).
+- P6  Gambar: `next/image` atau `<picture>` dengan AVIF/WebP, `srcset` responsif
+      (960 / 1600 / 2752w), `sizes="100vw"`. Layer hero dimuat `priority`;
+      gambar lain `loading="lazy"`.
+- P7  Budget: LCP < 2.5s (4G), CLS < 0.05, total berat layer hero ≤ 900KB pada desktop dan
+      ≤ 350KB pada mobile.
+- P8  Hormati `prefers-reduced-motion`: parallax menjadi statis, teks tampil tanpa
+      efek scramble/blur, marquee berhenti.
+
+## 5. Standar Responsif & Aksesibilitas
+- Breakpoint wajib dicek: 360, 390, 768, 1024, 1440, 1920px.
+- Mobile memakai mode parallax ringan (lihat StyleGuide §6.4); jangan sekadar
+  mematikan hero.
+- Kontras teks minimal WCAG AA (4.5:1 body, 3:1 heading besar).
+- Semua tombol ikon memiliki `aria-label`. Fokus keyboard terlihat (ring neon).
+- Teks animasi (Decrypted/Split/Blur) harus tetap punya teks asli di DOM
+  (aria-label atau sr-only) agar bisa dibaca screen reader & SEO.
+
+## 6. Definisi "Selesai" untuk Setiap Sub-task
+[ ] `npm run build` lolos tanpa error/warning TypeScript.
+[ ] `npm run lint` bersih.
+[ ] Dicek visual di desktop (1440) dan mobile (390).
+[ ] Tidak ada nilai hex/teks konten hardcode yang melanggar §2 / §3.
+[ ] Checklist di `Task.md` diperbarui.
+
+## 7. Komunikasi
+- Bahasa laporan ke pemilik: Bahasa Indonesia, ringkas.
+- Setiap akhir fase: ringkasan perubahan, file yang disentuh, hal yang perlu
+  dicek pemilik, dan risiko yang tersisa.

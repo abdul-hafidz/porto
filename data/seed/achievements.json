@@ -1,0 +1,4 @@
+[
+  { "id": "ach-1", "kind": "certificate", "title": "Contoh Sertifikat", "issuer": "Penerbit", "year": 2025, "order": 1, "status": "draft" },
+  { "id": "ach-2", "kind": "award", "title": "Contoh Penghargaan", "issuer": "Penyelenggara", "year": 2025, "order": 1, "status": "draft" }
+]

@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# env
+.env*.local
+.env
+
+# runtime data (konten dashboard & upload)
+data/store/
+data/uploads/
+
+# pipeline aset
+scripts/node_modules/
+scripts/.venv/
+assets/processed/
+assets/reference/
+
+npm-debug.log*
+.DS_Store
